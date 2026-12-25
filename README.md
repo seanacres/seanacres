@@ -1,48 +1,27 @@
 # Sean Acres
 
-Senior Product Manager at Weekend, a Series C AI voice and entertainment
-company, where I lead an AI agent harness that builds shippable games.
+I've led product as a founder, a director and a VP. I also learned to code,
+raise money and build with AI, because I wanted to be able to do all of it.
 
-Before Weekend: VP of Product at a Series B streaming startup at 3.6M MAU,
-founding PM on a #1 trivia game on iOS, and product lead for a title built on a
-180M-subscriber franchise. Seven products taken 0 to 1.
+I'm a Senior Product Manager at Weekend, where I lead product for Foundry, the
+AI platform we build our voice games on.
 
-I direct fleets of coding agents and stay in the engineering myself, setting
-the direction, the standards, and the evals they work against.
+## On my own time
 
-## Things I build on my own time
+**[Will Do, Chef](https://willdochef.com)** · waitlist open<br>
+What if one app knew everything the best cookbooks know? It learns your kitchen
+from a video, improves your recipes and helps you while you cook.
 
-**[Raretta](https://raretta.com)** · an autonomous car-buying agent<br>
-Name a car and a ceiling. It hunts dealer inventory around the clock and
-opens the negotiation by email, inside limits you set. The interesting part is
-the restraint: it blocks its own email when the model invents a price, and no
-deposit, credit pull or signature happens without a person approving that act.
+**[Animachord](https://animachord.com)** · waitlist open<br>
+Gives any app a memory and picks the right AI model for each job. It already
+runs the AI behind Will Do, Chef.
 
-**[Tellspike](https://tellspike.com)** · local AI for iPhone<br>
-Ask it anything without the question leaving your phone. When it does reach the
-cloud it sends an anonymized rewrite, and every cloud message carries a receipt
-of the exact text that left, so the privacy claim is checkable rather than
-asserted. Local memory runs on animachord, so the model on your phone learns
-you and the people in your life while the cloud learns nothing.
+**[Humkeep](https://seanacres.com/humkeep/)** · waitlist open<br>
+Runs Claude Code, Codex and Antigravity as one team across my four computers.
 
-**animachord** · a Python SDK for AI characters<br>
-Characters that remember you, decide whether they trust you, and gossip about
-each other behind your back. Built on published psychology: Big Five traits,
-attachment theory, Gottman ratios, Ebbinghaus memory decay. The relationship
-engine is deliberately LLM-free, so trust arcs stay reproducible and testable.
+**[Existential Burn](https://existentialburn.com)** · live, and
+[the code that reads your usage is here](https://github.com/seanacres/existentialburn-cli)<br>
+A leaderboard for how much you spend on Claude Code, dressed up as 1970s
+government paperwork.
 
-**Tosskeep** · an AI asset generator for game and app developers<br>
-Describe any asset your game or app needs and get it back engine-ready, from a
-sprite sheet to a rigged character to the sound it makes. The quality gate
-throws out what is not good enough, so what reaches you is the keep.
-
-**[existentialburn-cli](https://github.com/seanacres/existentialburn-cli)** ·
-Claude Code usage stats<br>
-Runs entirely on your machine. No prompt or code content leaves it.
-
-Most of these repos are private while the products are pre-launch. The links go
-where there is something to see.
-
-## Elsewhere
-
-[LinkedIn](https://linkedin.com/in/seanacres)
+[seanacres.com](https://seanacres.com) · [LinkedIn](https://linkedin.com/in/seanacres)
