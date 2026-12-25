@@ -4,7 +4,7 @@ I've led product as a founder, a director and a VP. I also learned to code,
 raise money and build with AI, because I wanted to be able to do all of it.
 
 I'm a Senior Product Manager at Weekend, where I lead product for Foundry, the
-AI platform we build our voice games on.
+AI platform we build our TV games on.
 
 ## On my own time
 
